@@ -1,0 +1,14 @@
+sudo apt remove piper
+
+cd ~
+wget https://github.com/rhasspy/piper/releases/latest/download/piper_linux_aarch64.tar.gz
+tar -xvf piper_linux_aarch64.tar.gz
+mv piper ~/piper_tts
+cd ~/piper_tts
+
+wget https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx
+wget https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json
+
+echo "hello from the duck" | ./piper \
+  --model en_US-lessac-medium.onnx \
+  --output_file test.wav

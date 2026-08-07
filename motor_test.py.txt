@@ -1,0 +1,35 @@
+# Optional hardware interfaces
+#dtparam=i2c_arm=on
+dtparam=i2s=on
+#dtparam=spi=on
+
+# Disable built-in audio
+dtparam=audio=off
+
+# Camera/display auto-detect
+camera_auto_detect=1
+display_auto_detect=1
+
+# Initramfs
+auto_initramfs=1
+
+# Video driver
+dtoverlay=vc4-kms-v3d,noaudio
+
+# 64-bit mode
+arm_64bit=1
+
+# Display overscan
+disable_overscan=1
+
+# Performance
+arm_boost=1
+
+[cm4]
+#otg_mode=1
+
+[cm5]
+dtoverlay=dwc2,dr_mode=host
+
+[all]
+dtoverlay=max98357a,no-sdmode

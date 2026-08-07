@@ -1,0 +1,33 @@
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setwarnings(False)
+
+Motor A
+GPIO.setup(17, GPIO.OUT)  # AIN1
+GPIO.setup(27, GPIO.OUT)  # AIN2
+GPIO.setup(12, GPIO.OUT)  # PWMA
+Motor B
+GPIO.setup(22, GPIO.OUT)  # BIN1
+GPIO.setup(23, GPIO.OUT)  # BIN2
+GPIO.setup(13, GPIO.OUT)  # PWMB
+
+pwma = GPIO.PWM(12, 1000)
+pwmb = GPIO.PWM(13, 1000)
+pwma.start(100)
+pwmb.start(100)
+
+Forward
+GPIO.output(17, GPIO.HIGH)
+GPIO.output(27, GPIO.LOW)
+GPIO.output(22, GPIO.HIGH)
+GPIO.output(23, GPIO.LOW)
+
+print("Motors should be running for 2 seconds...")
+time.sleep(2)
+
+pwma.stop()
+pwmb.stop()
+GPIO.cleanup()
+print("Done.")
