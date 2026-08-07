@@ -60,3 +60,8 @@ Duck-E fixes that. It's a Raspberry Pi-powered rubber duck that listens to your 
 ## Why It Matters
 
 Duck-E sits at the intersection of three existing debugging approaches — passive RDP, human peer help, and generative AI — and takes the strengths of each while minimizing their weaknesses: it's always available (unlike a peer), it talks back (unlike a silent duck), and it provides a physical, engaging presence that plain AI chat can't (unlike a chatbot). The result is a low-cost, approachable demonstration of how hardware and software can be woven together into a single interactive system.
+
+## Practical Demo
+
+Video which demonstrates Duck-E in action
+https://youtu.be/4e1PsCrz-Kk
